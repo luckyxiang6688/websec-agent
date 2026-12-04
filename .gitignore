@@ -1,0 +1,10 @@
+.venv/
+.env
+/PROJECT.md
+runs/
+reports/
+__pycache__/
+*.pyc
+node_modules/
+web/dist/
+.DS_Store
